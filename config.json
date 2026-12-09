@@ -1,0 +1,25 @@
+
+{
+    "data_file": "library_data.csv",
+    "output_directory": "outputs",
+    "processed_file": "engineered_library_data.csv",
+    "target_column": "Monthly_Issues",
+    "test_size": 0.2,
+    "random_state": 42,
+    "model_features": [
+        "Available_Copies",
+        "Total_Copies",
+        "Rating"
+    ],
+    "engineered_features": [
+        "Available_Copies",
+        "Total_Copies",
+        "Rating",
+        "Availability_Ratio",
+        "Used_Copies",
+        "Added_Year",
+        "Added_Month",
+        "Added_Quarter",
+        "Book_Age_Days"
+    ]
+}
